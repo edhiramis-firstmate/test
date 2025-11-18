@@ -1,3 +1,5 @@
 (async () => {
-  console.glol("Test");
+  console.log("Test");
+  console.glo("NO TEST")
 })();
+`
